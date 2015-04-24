@@ -128,12 +128,12 @@ Team Chat
 
 MAIN MENU/Settings/Controls/Controller
 - Soutpaw: -Slider-
-- Invert Look: -Slider-
-- Vibration: -Slider-
+- Invert Look: /toggle: enabled/disabled/
+- Vibration: /toggle: enabled/disabled/
 - Horizontal Sensitivity: -Slider-
 - Vertical Sensititivy: -Slider-
-- Look Acceleration: -Slider-
-- Merged Threshold: -Slider-
+- Look Acceleration: /toggle: enabled/disabled/
+- Merged Threshold: /toggle: enabled/disabled/
 
 MAIN MENU/Settings/Game Options
 - Field of View: <Next-Prev style selection |80|85|90|95|100|>
