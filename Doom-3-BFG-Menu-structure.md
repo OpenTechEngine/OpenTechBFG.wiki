@@ -127,7 +127,7 @@ Chat
 Team Chat
 
 MAIN MENU/Settings/Controls/Controller
-- Soutpaw: -Slider-
+- Soutpaw: /toggle: enabled/disabled/
 - Invert Look: /toggle: enabled/disabled/
 - Vibration: /toggle: enabled/disabled/
 - Horizontal Sensitivity: -Slider-
