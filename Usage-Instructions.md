@@ -2,7 +2,7 @@
 #Source code
 
 ##Git repository
-This project's GitHub.net Git repository can be checked out through Git with the following instruction set: 
+Git is recommended tool to be used, the zip files are hard to work with as we use submodules 
 
 > git clone https://github.com/OpenTechEngine/OpenTechBFG.git
 
