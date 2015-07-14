@@ -44,13 +44,15 @@ We use git submodules to git-link other git repositories in to our master. This 
 
 ###Dependencies Fedora
 
-// TODO add ffmpeg libs for bink videos	
-> yum install cmake SDL-devel openal-devel
+> yum install cmake SDL-devel openal-devel gcc-c++
+
+TODO add ffmpeg libs for bink videos
 
 ###Dependencies Debian/Ubuntu
 
 > apt-get install cmake libsdl1.2-dev libopenal-dev libavcodec-dev libavformat-dev libavutil-dev libswscale-dev
-// SDL2? freetype etc?
+
+TODO SDL2, g++
 
 ###Dependencies OpenSUSE (tested in 13.1)
 
@@ -63,18 +65,18 @@ If you have the repo and compiles with ffmpeg support, make sure you download "l
 
 ###Compiling
 
+**About SDL**
 Instead of SDL1.2 development files you can also use SDL2. Install SDL 2.0 and add to the cmake parameters -DSDL2=ON
 	
-	SDL2 has better input support (especially in the console) and better 
-	support for multiple displays (especially in fullscreen mode).
+SDL2 has better input support (especially in the console) and better support for multiple displays (especially in fullscreen mode).
 
 
-2. Generate the Makefiles using CMake:
-
+1. Generate the Makefiles using CMake:
 	> cd scripts/
+
 	> ./cmake-eclipse-linux-profile.sh
 	
-3. Compile OpenTechEngine targets with
-
+2. Compile OpenTechEngine targets with
 	> cd ../build
+
 	> make
