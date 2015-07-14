@@ -1,67 +1,68 @@
 
-____________________________________________
+#GETTING THE SOURCE CODE
 
-4) GETTING THE SOURCE CODE
-___________________________________
-
+##Git repository
 This project's GitHub.net Git repository can be checked out through Git with the following instruction set: 
 
-	> git clone https://github.com/OpenTechEngine/OpenTechBFG.git
+> git clone https://github.com/OpenTechEngine/OpenTechBFG.git
 
-If you don't want to use git, you can download the source as a zip file at
-	https://github.com/OpenTechEngine/OpenTechBFG/archive/master.zip
+##Branch
+Our current work-in-progress branch is cegui_layout, switching to that
 
+> git checkout cegui_layout
 
+##Submodules
+We use git submodules to git-link other git repositories in to our master. This allows us to have clean cut between our own work and the library providers, still we are able to package the whole engine and it's dependencies as a one.
 
-___________________________________________________________________
+> git submodule init
+> git submodule update
 
-5) COMPILING ON WIN32 WITH VISUAL C++ 2013 EXPRESS EDITION
-__________________________________________________________
+#Compiling
+
+##Windows
+
+###WIN32 VISUAL C++ 2013 EXPRESS EDITION
 
 1. Download and install the Visual C++ 2013 Express Edition.
 
-2. Download the DirectX SDK (June 2010) here:
-	http://www.microsoft.com/en-us/download/details.aspx?id=6812
+2. Download the [DirectX SDK (June 2010)](http://www.microsoft.com/en-us/download/details.aspx?id=6812)
 
-3. Download and install the latest CMake.
+3. Download and install the latest [CMake](http://www.cmake.org/)
 
-4. Generate the VC13 projects using CMake by doubleclicking a matching configuration .bat file in the neo/ folder.
+4. Generate the VC13 projects using CMake by double-clicking a matching .bat file in the scripts/ directory.
 
 5. Use the VC13 solution to compile what you need:
 	OpenTechEngine/build/OpenTechEngine.sln
-	
+
+**Videos**
 6. Download ffmpeg-20140405-git-ec8789a-win32-shared.7z from ffmpeg.zeranoe.com/builds/win32/shared
 
 7. Extract the FFmpeg DLLs to your current build directory under OpenTechEngine/build/
 
+##GNU/Linux
 
-__________________________________
+###Dependencies Fedora
 
-6) COMPILING ON GNU/LINUX
-_________________________
+// TODO add ffmpeg libs for bink videos	
+> yum install cmake SDL-devel openal-devel
 
+###Dependencies Debian/Ubuntu
 
-1. You need the following dependencies in order to compile OpenTechEngine with all features:
- 
-	On Debian or Ubuntu:
+> apt-get install cmake libsdl1.2-dev libopenal-dev libavcodec-dev libavformat-dev libavutil-dev libswscale-dev
+// SDL2? freetype etc?
 
-		> apt-get install cmake libsdl1.2-dev libopenal-dev libavcodec-dev libavformat-dev libavutil-dev libswscale-dev
-	
-	On Fedora
+###Dependencies OpenSUSE (tested in 13.1)
 
-		// TODO add ffmpeg libs for bink videos
-		
-		> yum install cmake SDL-devel openal-devel
-	
-	On openSUSE (tested in 13.1)
-	
-		> zypper in openal-soft-devel cmake libSDL-devel libffmpeg1-devel
-	
-		For SDL 2 replace "libSDL-devel" with "libSDL2-devel".
-		"libffmpeg1-devel" requires the PackMan repository. If you don't have that repo, and don't want to add it, remove the "libffmpeg1-devel" option and compile without ffmpeg support.
-		If you have the repo and compiles with ffmpeg support, make sure you download "libffmpeg1-devel", and not "libffmpeg-devel".
-	
-	Instead of SDL1.2 development files you can also use SDL2. Install SDL 2.0 and add to the cmake parameters -DSDL2=ON
+> zypper in openal-soft-devel cmake libSDL-devel libffmpeg1-devel
+
+For SDL 2 replace "libSDL-devel" with "libSDL2-devel".
+"libffmpeg1-devel" requires the PackMan repository. If you don't have that repo, and don't want to add it, remove the "libffmpeg1-devel" option and compile without ffmpeg support.
+
+If you have the repo and compiles with ffmpeg support, make sure you download "libffmpeg1-devel", and not "libffmpeg-devel".
+
+###Compiling
+
+Instead of SDL1.2 development files you can also use SDL2. Install SDL 2.0 and add to the cmake parameters -DSDL2=ON
 	
 	SDL2 has better input support (especially in the console) and better 
 	support for multiple displays (especially in fullscreen mode).
@@ -69,7 +70,7 @@ _________________________
 
 2. Generate the Makefiles using CMake:
 
-	> cd neo/
+	> cd scripts/
 	> ./cmake-eclipse-linux-profile.sh
 	
 3. Compile OpenTechEngine targets with
