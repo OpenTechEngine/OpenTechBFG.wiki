@@ -15,6 +15,7 @@ Our current work-in-progress branch is cegui_layout, switching to that
 We use git submodules to git-link other git repositories in to our master. This allows us to have clean cut between our own work and the library providers, still we are able to package the whole engine and it's dependencies as a one.
 
 > git submodule init
+
 > git submodule update
 
 #Compiling
