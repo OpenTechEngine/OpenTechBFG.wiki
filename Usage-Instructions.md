@@ -80,3 +80,8 @@ SDL2 has better input support (especially in the console) and better support for
 	> cd ../build
 
 	> make
+
+###Automated Builds
+We use travis-ci for continuous integration, all our branch should build and there is a sticker on the front page indicating the status.
+
+See more at [Workflow Automation](Workflow Automation)
