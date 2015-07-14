@@ -1,5 +1,5 @@
 
-#GETTING THE SOURCE CODE
+#Source code
 
 ##Git repository
 This project's GitHub.net Git repository can be checked out through Git with the following instruction set: 
