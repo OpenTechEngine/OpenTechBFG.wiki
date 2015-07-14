@@ -81,6 +81,20 @@ SDL2 has better input support (especially in the console) and better support for
 
 	> make
 
+###Cross-compiling
+Mingw is used on our build automation system to deliver windows binaries on **Ubuntu Trusty**. It's also tested to work on Fedora 20.
+
+> apt-get install g++-mingw-w64-x86-64
+
+> mkdir -p build
+
+> cd build
+
+> cmake -G "Eclipse CDT4 - Unix Makefiles" -DCMAKE_TOOLCHAIN_FILE=../scripts/mingw32.toolchain.cmake -DCMAKE_BUILD_TYPE=Debug -DSDL2=OFF -DBUNDLED_FREETYPE=ON -DBUNDLED_OPENAL=ON ../ 
+
+> make
+
+
 ###Automated Builds
 We use travis-ci for continuous integration, all our branch should build and there is a sticker on the front page indicating the status.
 
