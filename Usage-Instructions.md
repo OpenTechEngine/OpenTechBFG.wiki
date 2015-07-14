@@ -44,19 +44,19 @@ We use git submodules to git-link other git repositories in to our master. This 
 
 ###Dependencies Fedora
 
-> yum install cmake SDL-devel openal-devel gcc-c++
+> yum install cmake SDL-devel openal-devel gcc-c++ freetype-devel
 
 TODO add ffmpeg libs for bink videos
 
 ###Dependencies Debian/Ubuntu
 
-> apt-get install cmake libsdl1.2-dev libopenal-dev libavcodec-dev libavformat-dev libavutil-dev libswscale-dev
+> apt-get install cmake libsdl1.2-dev libopenal-dev libavcodec-dev libavformat-dev libavutil-dev libswscale-dev freetype-dev
 
 TODO SDL2, g++
 
 ###Dependencies OpenSUSE (tested in 13.1)
 
-> zypper in openal-soft-devel cmake libSDL-devel libffmpeg1-devel
+> zypper in openal-soft-devel cmake libSDL-devel libffmpeg1-devel freetype-devel
 
 For SDL 2 replace "libSDL-devel" with "libSDL2-devel".
 "libffmpeg1-devel" requires the PackMan repository. If you don't have that repo, and don't want to add it, remove the "libffmpeg1-devel" option and compile without ffmpeg support.
