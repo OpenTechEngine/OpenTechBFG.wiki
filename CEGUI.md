@@ -1,6 +1,6 @@
 #Compiling CEED Cegui Editor
 
-**The compile flags we use to create the cegui-library for OpenTechBFG are not compatible with CEED. So we compile it once more to support the editor.
+The compile flags we use to create the cegui-library for OpenTechBFG are not compatible with CEED. So we compile it once more to support the editor.
 
 Dependencies: freeimage-devel  pyside-tools boost-python PyOpenGL LibXML2-devel GLFW-devel mercurial
 
