@@ -5,10 +5,15 @@
 
 Controlled by file .travis.yml
 
+##AppVeyor
+[AppVeyor](https://ci.appveyor.com/project/kortemik/opentechbfg)
+
+Controlled by file appveyor.yml
+
 **TODO no unit tests**
 
 ##Binaries
-[SourceForge Test Repository](http://sourceforge.net/projects/testrepositoryproject/files/TestRel/)
+[SourceForge Test Repository](http://sourceforge.net/projects/opentechengine/files/snapshot/)
 
 #Code analysis
 ##Coverity
