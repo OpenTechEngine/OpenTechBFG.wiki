@@ -13,7 +13,7 @@ Controlled by file appveyor.yml
 **TODO no unit tests**
 
 ##Binaries
-[SourceForge Test Repository](http://sourceforge.net/projects/opentechengine/files/snapshot/)
+[SourceForge OpenTechEngine Repository](http://sourceforge.net/projects/opentechengine/files/snapshot/)
 
 #Code analysis
 ##Coverity
